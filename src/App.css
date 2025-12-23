@@ -1,0 +1,156 @@
+.App {
+  text-align: center;
+}
+
+.App-logo {
+  height: 40vmin;
+  pointer-events: none;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .App-logo {
+    animation: App-logo-spin infinite 20s linear;
+  }
+}
+
+.App-header {
+  background-color: #282c34;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  font-size: calc(10px + 2vmin);
+  color: white;
+}
+
+.App-link {
+  color: #61dafb;
+}
+
+@keyframes App-logo-spin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+html {
+  scroll-behavior: smooth;
+}
+
+.gjs-divider {
+  height: 3px;
+  width: 100%;
+  margin: 10px;
+  background-color: rgba(0, 0, 0, 0.05);
+}
+
+#i80q9 {
+  background-image: linear-gradient(rgba(0, 0, 0, 0.5) 1%, rgba(0, 0, 0, 0.5) 100%), linear-gradient(rgba(0, 0, 0, 0.5) 1%, rgba(0, 0, 0, 0.5) 100%);
+  background-position: 0px 0px, 0px 0px;
+  background-size: 100% 100%, 100% 100%;
+  background-repeat: repeat, no-repeat;
+  background-attachment: scroll, scroll;
+  background-origin: padding-box, padding-box;
+  background-color: rgba(0, 0, 0, 0.97);
+}
+
+#ib08t {
+  color: black;
+  padding-top: 0px;
+  padding-right: 0px;
+  padding-bottom: 0px;
+  padding-left: 467px;
+  margin-top: 0px;
+  margin-right: 717px;
+  margin-bottom: 0px;
+  margin-left: 70px;
+  width: 623px;
+}
+
+#iry42 {
+  color: rgba(198, 187, 35, 0.93);
+}
+
+#iic5p {
+  color: black;
+  width: 254px;
+  height: 169px;
+  position: relative;
+  left: 30px;
+}
+
+#izdvj {
+  padding: 10px;
+  color: rgba(240, 227, 227, 1);
+}
+
+#ixgf5 {
+  font-size: 18pt;
+}
+
+#ia1bl {
+  font-size: 18pt;
+}
+
+#ilfnq {
+  font-size: 18pt;
+}
+
+#iv1ll {
+  color: black;
+  width: 273px;
+  height: 177px;
+  position: relative;
+  left: 18%;
+}
+
+#i0cf9 {
+  color: black;
+  width: 134px;
+  height: 100px;
+  padding-top: 0px;
+  padding-right: 108px;
+  padding-bottom: 0px;
+  padding-left: 0px;
+}
+
+#iz20v {
+  color: black;
+  width: 273px;
+  height: 183px;
+  position: relative;
+  left: 20%;
+}
+
+#ixn9ug {
+  color: black;
+  width: 278px;
+  height: 209px;
+  position: relative;
+  left: 40%;
+}
+
+#i869lr {
+  color: black;
+  width: 233px;
+  height: 233px;
+  position: relative;
+  left: 25%;
+}
+
+#i0g39l {
+  padding: 10px;
+  color: rgba(255, 254, 254, 1);
+}
+
+#izntxh {
+  font-size: 18pt;
+}
+
+#irjvl4 {
+  font-size: 24pt;
+  color: rgba(247, 233, 233, 1);
+}
